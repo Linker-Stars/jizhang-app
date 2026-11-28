@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">钞能力</string>
+
+    <!-- 底部导航 -->
+    <string name="tab_ledger">明细</string>
+    <string name="tab_add">记账</string>
+    <string name="tab_stats">统计</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- 通用 -->
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+
+    <!-- 明细页 -->
+    <string name="income">收入</string>
+    <string name="expense">支出</string>
+    <string name="balance">结余</string>
+    <string name="no_transactions">还没有账单，点右下角记一笔吧</string>
+    <string name="month_total">本月支出 %1$s　收入 %2$s</string>
+    <string name="delete_transaction_title">删除这笔账单？</string>
+    <string name="delete_transaction_msg">「%1$s %2$s」将被删除，无法恢复。</string>
+    <string name="deleted">已删除</string>
+    <string name="current_month">本月</string>
+
+    <!-- 记账页 -->
+    <string name="amount_hint">0.00</string>
+    <string name="amount_empty">请输入金额</string>
+    <string name="amount_invalid">金额格式不对</string>
+    <string name="category_required">请选择一个分类</string>
+    <string name="note_hint">写点什么…（可选）</string>
+    <string name="pick_date">选择日期</string>
+    <string name="saved">已保存</string>
+    <string name="save_failed">保存失败</string>
+    <string name="today">今天</string>
+
+    <!-- 统计页 -->
+    <string name="stats_title">统计</string>
+    <string name="month_expense">支出</string>
+    <string name="month_income">收入</string>
+    <string name="expense_pie_title">支出分类占比</string>
+    <string name="income_pie_title">收入分类占比</string>
+    <string name="pie_center_total">总支出</string>
+    <string name="pie_center_total_income">总收入</string>
+    <string name="no_income_data">该时段暂无收入</string>
+    <string name="trend_title">近6个月收支趋势</string>
+    <string name="trend_title_year">全年月度收支趋势</string>
+    <string name="trend_title_custom">区间收支趋势</string>
+    <string name="other">其他</string>
+    <string name="no_data">该时段暂无支出</string>
+    <string name="prev_month">上个月</string>
+    <string name="next_month">下个月</string>
+    <string name="stats_range">%1$s年%2$s月</string>
+    <string name="stats_mode_month">月</string>
+    <string name="stats_mode_year">年</string>
+    <string name="stats_mode_custom">自定义</string>
+    <string name="custom_start">起始日期</string>
+    <string name="custom_end">结束日期</string>
+    <string name="pick_start_date">选择起始日期</string>
+    <string name="pick_end_date">选择结束日期</string>
+    <string name="year_monthly_title">月度收支明细</string>
+    <string name="month_col">月份</string>
+
+    <!-- 设置页 -->
+    <string name="manage_categories">分类管理</string>
+    <string name="export_csv">导出账单 (CSV)</string>
+    <string name="about">关于</string>
+    <string name="about_text">钞能力 v1.0\n一个简简单单的记账本</string>
+    <string name="export_success">已导出到下载目录：%1$s</string>
+    <string name="export_failed">导出失败</string>
+    <string name="no_records_to_export">还没有账单可以导出</string>
+    <string name="exporting">正在导出…</string>
+    <string name="export_file_name">钞能力账单_%1$s.csv</string>
+
+    <!-- 分类管理 -->
+    <string name="new_category">新建分类</string>
+    <string name="category_name_hint">分类名称</string>
+    <string name="category_name_empty">请输入分类名称</string>
+    <string name="pick_icon">选个图标</string>
+    <string name="category_saved">分类已保存</string>
+    <string name="delete_category_title">删除分类「%1$s」？</string>
+    <string name="delete_category_in_use">该分类已有 %1$d 笔账单，删除后将停用：历史账单保留，但不能再选择此分类记账。确定？</string>
+    <string name="delete_category_empty">删除后不可恢复。确定？</string>
+    <string name="category_disabled">已停用</string>
+    <string name="builtin_category">内置分类不能删除</string>
+    <string name="builtin_category_hint">（内置）</string>
+    <string name="no_categories">暂无分类</string>
+    <string name="activate_category">重新启用</string>
+    <string name="drag_to_reorder">拖动排序</string>
+</resources>

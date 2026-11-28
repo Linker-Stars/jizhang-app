@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色：沉稳墨绿 -->
+    <color name="primary">#2F6B5F</color>
+    <color name="primary_dark">#1F4D44</color>
+    <!-- 收入：柔和绿 / 支出：柔和红（低饱和不扎眼） -->
+    <color name="income">#3E9B6F</color>
+    <color name="expense">#C96B5E</color>
+    <!-- 背景与文本 -->
+    <color name="white">#FFFFFF</color>
+    <color name="bg_page">#FAF7F4</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_primary">#3A3A3A</color>
+    <color name="text_secondary">#9A948E</color>
+    <color name="divider">#EFE9E3</color>
+    <color name="chip_bg">#F1ECE6</color>
+    <color name="chart_other">#D6CFC8</color>
+    <color name="overlay">#80000000</color>
+</resources>
